@@ -132,7 +132,7 @@ I used a HF space to deploy an instant jupyter space with L40sGPU working under 
 
 Did it actually learn anything? Here's what the WandB curves look like across 8 runs:
 
-![per-task rewards](vir_env/plots/wandb_rewards_by_task.png)
+![per-task rewards](plots/wandb_rewards_by_task.png)
 
 The `rewards/easy/mean` line for run_007 is the one I keep staring at. It goes up to about 1.2–1.4 and just... stays there. The greedy ceiling is 1.45. So the model is basically playing optimal easy-mode after a couple hundred steps — not by being told the rules, but by playing the game enough times that it internalized them.
 
@@ -142,7 +142,7 @@ Hard mode is flat for everyone at around −5 to −7. And that's actually fine 
 
 Then there's the loss curve, which looks like this:
 
-![train metrics](vir_env/plots/wandb_train_metrics.png)
+![train metrics](plots/wandb_train_metrics.png)
 
 It's basically zero the whole time. When I first saw this I thought something was broken. But it's actually correct — GRPO doesn't minimize cross-entropy the way supervised learning does. It ranks completions within a batch and shifts the policy toward the higher-scoring ones. The loss can be near zero while the policy is actively changing. The thing to watch is the reward curve, not the loss.
 
