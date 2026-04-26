@@ -1,0 +1,5 @@
+[34m[1mwandb[0m: Initializing weave.
+[36m[1mweave[0m: Logged in as Weights & Biases user: arunm7648.
+[36m[1mweave[0m: View Weave data at https://wandb.ai/arunm7648-bi/ai-soar-rl-training/weave
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+W0425 23:09:08.459980 31840 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.

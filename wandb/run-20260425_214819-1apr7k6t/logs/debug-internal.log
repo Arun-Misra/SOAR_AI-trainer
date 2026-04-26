@@ -1,0 +1,32 @@
+{"time":"2026-04-25T21:48:22.4738493+05:30","level":"INFO","msg":"wandb-core"}
+{"time":"2026-04-25T21:48:22.4743692+05:30","level":"INFO","msg":"stream: starting","core version":"0.26.1"}
+{"time":"2026-04-25T21:48:23.2063149+05:30","level":"INFO","msg":"stream: created new stream","id":"1apr7k6t"}
+{"time":"2026-04-25T21:48:23.2068184+05:30","level":"INFO","msg":"handler: started"}
+{"time":"2026-04-25T21:48:23.2078529+05:30","level":"INFO","msg":"stream: started"}
+{"time":"2026-04-25T21:48:23.2078529+05:30","level":"INFO","msg":"writer: started","stream_id":"1apr7k6t"}
+{"time":"2026-04-25T21:48:23.2078529+05:30","level":"INFO","msg":"sender: started"}
+{"time":"2026-04-25T21:48:24.3571746+05:30","level":"INFO","msg":"filestream: sending request","total_files":1,"console_offset":0,"console_lines":1}
+{"time":"2026-04-25T21:48:25.0410278+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:48:39.3574678+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":0,"events_lines":2,"console_offset":0,"console_lines":14,"uploaded_len":2}
+{"time":"2026-04-25T21:48:39.8083818+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:48:54.35769+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":2,"events_lines":2,"console_offset":14,"console_lines":7}
+{"time":"2026-04-25T21:48:54.9805799+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:49:09.3572297+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":4,"events_lines":2,"console_offset":20,"console_lines":1}
+{"time":"2026-04-25T21:49:11.2407411+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:49:24.357259+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":6,"events_lines":2,"console_offset":20,"console_lines":1}
+{"time":"2026-04-25T21:49:25.2268267+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:49:39.3576964+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":8,"events_lines":2,"console_offset":20,"console_lines":1}
+{"time":"2026-04-25T21:49:39.8544479+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:49:54.3573906+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":10,"events_lines":2,"console_offset":20,"console_lines":1}
+{"time":"2026-04-25T21:49:54.8220361+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:50:09.357289+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":12,"events_lines":2,"console_offset":20,"console_lines":1}
+{"time":"2026-04-25T21:50:09.799317+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:50:24.3574731+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":14,"events_lines":2,"console_offset":20,"console_lines":9}
+{"time":"2026-04-25T21:50:24.7751536+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:50:35.9349432+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-04-25T21:50:35.9349432+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"console_offset":29,"console_lines":70,"uploaded_len":3,"complete":true,"exit_code":1}
+{"time":"2026-04-25T21:50:36.5669825+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-25T21:50:36.5669825+05:30","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-04-25T21:50:36.5669825+05:30","level":"INFO","msg":"handler: closed"}
+{"time":"2026-04-25T21:50:36.5674889+05:30","level":"INFO","msg":"sender: closed"}
+{"time":"2026-04-25T21:50:36.5674889+05:30","level":"INFO","msg":"stream: all finished"}

@@ -1,0 +1,19 @@
+[34m[1mwandb[0m: Detected [huggingface_hub.inference, mcp] in use.
+[34m[1mwandb[0m: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+[34m[1mwandb[0m: For more information, check out the docs at: https://weave-docs.wandb.ai
+Traceback (most recent call last):
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 341, in <module>
+    main()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 303, in main
+    ensure_cuda_available()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 233, in ensure_cuda_available
+    raise RuntimeError(
+RuntimeError: CUDA is not available in this Python environment. Install a CUDA-enabled PyTorch build and re-run training. Current torch build appears to be CPU-only.
+Traceback (most recent call last):
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 341, in <module>
+    main()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 303, in main
+    ensure_cuda_available()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 233, in ensure_cuda_available
+    raise RuntimeError(
+RuntimeError: CUDA is not available in this Python environment. Install a CUDA-enabled PyTorch build and re-run training. Current torch build appears to be CPU-only.

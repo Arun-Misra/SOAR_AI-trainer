@@ -1,0 +1,40 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            gxcddmhqwswlnjf8sz6h7r4ngmi5za0p:
+                args:
+                    - --num-rows
+                    - "2"
+                    - --max-steps
+                    - "1"
+                codePath: train.py
+                codePathLocal: train.py
+                email: arunm7648@gmail.com
+                executable: C:\Users\kanha\AppData\Local\Programs\Python\Python310\python.exe
+                host: LAPTOP-0LAKA4IE
+                os: Windows-10-10.0.26200-SP0
+                program: C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py
+                python: CPython 3.10.0
+                root: C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env
+                startedAt: "2026-04-25T16:03:00.542798Z"
+                writerId: gxcddmhqwswlnjf8sz6h7r4ngmi5za0p
+        m: []
+        python_version: 3.10.0
+        t:
+            "1":
+                - 1
+                - 49
+                - 51
+                - 105
+            "2":
+                - 1
+                - 49
+                - 51
+                - 105
+            "4": 3.10.0
+            "5": 0.26.1
+            "8":
+                - 3
+            "12": 0.26.1
+            "13": windows-amd64

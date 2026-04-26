@@ -1,0 +1,9 @@
+{"time":"2026-04-25T22:00:10.9648773+05:30","level":"INFO","msg":"main: starting server","port-filename":"C:\\Users\\kanha\\AppData\\Local\\Temp\\tmpikkufhcj\\port-25052.txt","pid":25052,"detached":false,"idle-timeout":600000000000,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-04-25T22:00:10.9675821+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":25052}
+{"time":"2026-04-25T22:00:10.9675821+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"C:\\Users\\kanha\\AppData\\Local\\Temp\\wandb-25052-26556-920683684\\socket","Net":"unix"}}
+{"time":"2026-04-25T22:00:10.9675821+05:30","level":"INFO","msg":"server: accepting connections","addr":{"IP":"127.0.0.1","Port":61228,"Zone":""}}
+{"time":"2026-04-25T22:00:13.2094198+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(127.0.0.1:61232)"}
+{"time":"2026-04-25T22:00:13.2221797+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"kgvyfjqf","id":"1(127.0.0.1:61232)"}
+{"time":"2026-04-25T22:00:13.8610005+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"kgvyfjqf","id":"1(127.0.0.1:61232)"}
+{"time":"2026-04-25T22:00:19.9253996+05:30","level":"INFO","msg":"connection: cancelling request","id":"1(127.0.0.1:61232)","requestId":"a601cx97jaow"}
+{"time":"2026-04-25T22:02:18.1041457+05:30","level":"INFO","msg":"main: received shutdown signal","signal":15}

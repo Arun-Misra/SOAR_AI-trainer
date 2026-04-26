@@ -1,0 +1,36 @@
+2026-04-25 21:48:20,003 INFO    MainThread:24028 [wandb_setup.py:_flush():81] Current SDK version is 0.26.1
+2026-04-25 21:48:20,003 INFO    MainThread:24028 [wandb_setup.py:_flush():81] Configure stats pid to 24028
+2026-04-25 21:48:20,003 INFO    MainThread:24028 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-04-25 21:48:20,003 INFO    MainThread:24028 [wandb_init.py:setup_run_log_directory():723] Logging user logs to C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\wandb\run-20260425_214819-1apr7k6t\logs\debug.log
+2026-04-25 21:48:20,003 INFO    MainThread:24028 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\wandb\run-20260425_214819-1apr7k6t\logs\debug-internal.log
+2026-04-25 21:48:20,006 INFO    MainThread:24028 [wandb_init.py:init():850] calling init triggers
+2026-04-25 21:48:20,006 INFO    MainThread:24028 [wandb_init.py:init():855] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-04-25 21:48:20,006 INFO    MainThread:24028 [wandb_init.py:init():898] starting backend
+2026-04-25 21:48:22,461 INFO    MainThread:24028 [wandb_init.py:init():913] sending inform_init request
+2026-04-25 21:48:23,208 INFO    MainThread:24028 [wandb_init.py:init():918] backend started and connected
+2026-04-25 21:48:23,208 INFO    MainThread:24028 [wandb_init.py:init():988] updated telemetry
+2026-04-25 21:48:23,210 INFO    MainThread:24028 [wandb_init.py:init():1011] communicating run to backend with 90.0 second timeout
+2026-04-25 21:48:23,757 INFO    MainThread:24028 [wandb_init.py:init():1056] starting run threads in backend
+2026-04-25 21:48:24,352 INFO    MainThread:24028 [wandb_run.py:_console_start():2554] atexit reg
+2026-04-25 21:48:24,352 INFO    MainThread:24028 [wandb_run.py:_redirect():2403] redirect: wrap_raw
+2026-04-25 21:48:24,352 INFO    MainThread:24028 [wandb_run.py:_redirect():2472] Wrapping output streams.
+2026-04-25 21:48:24,352 INFO    MainThread:24028 [wandb_run.py:_redirect():2495] Redirects installed.
+2026-04-25 21:48:24,355 INFO    MainThread:24028 [wandb_init.py:init():1094] run started, returning control to user process
+2026-04-25 21:50:33,618 INFO    wandb-AsyncioManager-main:24028 [service_client.py:_forward_responses():134] Reached EOF.
+2026-04-25 21:50:33,618 INFO    wandb-AsyncioManager-main:24028 [mailbox.py:close():155] Closing mailbox, abandoning 1 handles.
+2026-04-25 21:50:36,592 ERROR   wandb-AsyncioManager-main:24028 [asyncio_manager.py:fn_wrap_exceptions():184] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\wandb\sdk\lib\asyncio_manager.py", line 182, in fn_wrap_exceptions
+    await fn()
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\wandb\sdk\lib\service\service_client.py", line 45, in publish
+    await self._send_server_request(request)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\wandb\sdk\lib\service\service_client.py", line 87, in _send_server_request
+    await self._drain_writer()
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\wandb\sdk\lib\service\service_client.py", line 96, in _drain_writer
+    await self._writer.drain()
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\asyncio\streams.py", line 372, in drain
+    await self._protocol._drain_helper()
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\asyncio\streams.py", line 171, in _drain_helper
+    raise ConnectionResetError('Connection lost')
+ConnectionResetError: Connection lost

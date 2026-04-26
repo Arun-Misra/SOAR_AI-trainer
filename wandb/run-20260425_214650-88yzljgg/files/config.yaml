@@ -1,0 +1,65 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            5enrseanyetfdcavmproysbqi52hasgb:
+                args:
+                    - --num-rows
+                    - "2"
+                    - --max-steps
+                    - "1"
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 14
+                cpu_count_logical: 20
+                cudaVersion: "13.1"
+                disk:
+                    /:
+                        total: "943178379264"
+                        used: "862525378560"
+                email: arunm7648@gmail.com
+                executable: C:\Users\kanha\AppData\Local\Programs\Python\Python310\python.exe
+                gpu: NVIDIA GeForce RTX 4070 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 4608
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4070 Laptop GPU
+                      uuid: GPU-4b809c59-cf04-bd45-27aa-437baf0f60de
+                host: LAPTOP-0LAKA4IE
+                memory:
+                    total: "34070388736"
+                os: Windows-10-10.0.26200-SP0
+                program: C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py
+                python: CPython 3.10.0
+                root: C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env
+                startedAt: "2026-04-25T16:16:50.655831Z"
+                writerId: 5enrseanyetfdcavmproysbqi52hasgb
+        m: []
+        python_version: 3.10.0
+        t:
+            "1":
+                - 1
+                - 49
+                - 51
+                - 105
+            "2":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 51
+                - 53
+                - 71
+                - 84
+                - 95
+                - 98
+                - 105
+            "4": 3.10.0
+            "5": 0.26.1
+            "8":
+                - 3
+            "12": 0.26.1
+            "13": windows-amd64

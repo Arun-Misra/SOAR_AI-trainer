@@ -1,0 +1,21 @@
+{"time":"2026-04-25T21:55:26.7017072+05:30","level":"INFO","msg":"main: starting server","port-filename":"C:\\Users\\kanha\\AppData\\Local\\Temp\\tmpo17cvq4x\\port-912.txt","pid":912,"detached":false,"idle-timeout":600000000000,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-04-25T21:55:26.7038213+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":912}
+{"time":"2026-04-25T21:55:26.7038213+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"C:\\Users\\kanha\\AppData\\Local\\Temp\\wandb-912-29156-3549816638\\socket","Net":"unix"}}
+{"time":"2026-04-25T21:55:26.7038213+05:30","level":"INFO","msg":"server: accepting connections","addr":{"IP":"127.0.0.1","Port":52278,"Zone":""}}
+{"time":"2026-04-25T21:55:28.9257376+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:55:28.9423726+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"q2sf6sfp","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:55:29.5792948+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"q2sf6sfp","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:55:35.4375136+05:30","level":"INFO","msg":"connection: cancelling request","id":"1(127.0.0.1:52281)","requestId":"0mmnmoh6ks6c"}
+{"time":"2026-04-25T21:56:11.9283899+05:30","level":"INFO","msg":"connection: cancelling request","id":"1(127.0.0.1:52281)","requestId":"0mmnmoh6ks6c"}
+{"time":"2026-04-25T21:56:14.8315599+05:30","level":"INFO","msg":"connection: cancelling request","id":"1(127.0.0.1:52281)","requestId":"0mmnmoh6ks6c"}
+{"time":"2026-04-25T21:56:14.8338179+05:30","level":"INFO","msg":"handleInformFinish: finish message received","streamId":"q2sf6sfp","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:56:14.8348745+05:30","level":"INFO","msg":"handleInformFinish: stream closed","streamId":"q2sf6sfp","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:56:16.5563523+05:30","level":"INFO","msg":"connection: closing","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:56:16.5563523+05:30","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:56:16.5563523+05:30","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:56:16.5563523+05:30","level":"INFO","msg":"server is shutting down"}
+{"time":"2026-04-25T21:56:16.5563523+05:30","level":"INFO","msg":"connection: closed successfully","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:56:16.5563523+05:30","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(127.0.0.1:52281)"}
+{"time":"2026-04-25T21:56:16.5563523+05:30","level":"INFO","msg":"server: listener closed","addr":{"Name":"C:\\Users\\kanha\\AppData\\Local\\Temp\\wandb-912-29156-3549816638\\socket","Net":"unix"}}
+{"time":"2026-04-25T21:56:16.5568733+05:30","level":"INFO","msg":"server: listener closed","addr":{"IP":"127.0.0.1","Port":52278,"Zone":""}}
+{"time":"2026-04-25T21:56:16.5568733+05:30","level":"INFO","msg":"server is closed"}

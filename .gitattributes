@@ -33,3 +33,6 @@ saved_model/**/* filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
 *.zst filter=lfs diff=lfs merge=lfs -text
 *tfevents* filter=lfs diff=lfs merge=lfs -text
+wandb/run-20260425_220511-a3nvc0zo/run-a3nvc0zo.wandb filter=lfs diff=lfs merge=lfs -text
+wandb/run-20260425_225121-3ow3ovh7/run-3ow3ovh7.wandb filter=lfs diff=lfs merge=lfs -text
+wandb/run-20260425_231519-vzjcsp7z/run-vzjcsp7z.wandb filter=lfs diff=lfs merge=lfs -text

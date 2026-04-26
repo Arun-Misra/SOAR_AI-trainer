@@ -1,0 +1,91 @@
+[34m[1mwandb[0m: Detected [huggingface_hub.inference, mcp] in use.
+[34m[1mwandb[0m: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+[34m[1mwandb[0m: For more information, check out the docs at: https://weave-docs.wandb.ai
+Skipping import of cpp extensions due to incompatible torch version. Please upgrade to torch >= 2.11.0 (found 2.8.0+cu126).
+W0425 21:45:47.693101 34000 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Traceback (most recent call last):
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 156, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\importlib\__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\trainer\grpo_trainer.py", line 56, in <module>
+    from .callbacks import SyncRefModelCallback
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\trainer\callbacks.py", line 42, in <module>
+    from .judges import BasePairwiseJudge
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\trainer\judges.py", line 29, in <module>
+    import llm_blender
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\llm_blender\__init__.py", line 1, in <module>
+    from llm_blender.blender.blender import Blender
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\llm_blender\blender\blender.py", line 11, in <module>
+    from .blender_utils import (
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\llm_blender\blender\blender_utils.py", line 22, in <module>
+    from transformers.utils.hub import TRANSFORMERS_CACHE
+ImportError: cannot import name 'TRANSFORMERS_CACHE' from 'transformers.utils.hub' (C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\utils\hub.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 348, in <module>
+    main()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 312, in main
+    GRPOConfig, GRPOTrainer = import_trl_components()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 271, in import_trl_components
+    from trl import GRPOConfig, GRPOTrainer
+  File "<frozen importlib._bootstrap>", line 1075, in _handle_fromlist
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 147, in __getattr__
+    value = getattr(module, name)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 146, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 158, in _get_module
+    raise RuntimeError(
+RuntimeError: Failed to import trl.trainer.grpo_trainer because of the following error (look up to see its traceback):
+cannot import name 'TRANSFORMERS_CACHE' from 'transformers.utils.hub' (C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\utils\hub.py)
+Traceback (most recent call last):
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 156, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\importlib\__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\trainer\grpo_trainer.py", line 56, in <module>
+    from .callbacks import SyncRefModelCallback
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\trainer\callbacks.py", line 42, in <module>
+    from .judges import BasePairwiseJudge
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\trainer\judges.py", line 29, in <module>
+    import llm_blender
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\llm_blender\__init__.py", line 1, in <module>
+    from llm_blender.blender.blender import Blender
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\llm_blender\blender\blender.py", line 11, in <module>
+    from .blender_utils import (
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\llm_blender\blender\blender_utils.py", line 22, in <module>
+    from transformers.utils.hub import TRANSFORMERS_CACHE
+ImportError: cannot import name 'TRANSFORMERS_CACHE' from 'transformers.utils.hub' (C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\utils\hub.py)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 348, in <module>
+    main()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 312, in main
+    GRPOConfig, GRPOTrainer = import_trl_components()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 271, in import_trl_components
+    from trl import GRPOConfig, GRPOTrainer
+  File "<frozen importlib._bootstrap>", line 1075, in _handle_fromlist
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 147, in __getattr__
+    value = getattr(module, name)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 146, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 158, in _get_module
+    raise RuntimeError(
+RuntimeError: Failed to import trl.trainer.grpo_trainer because of the following error (look up to see its traceback):
+cannot import name 'TRANSFORMERS_CACHE' from 'transformers.utils.hub' (C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\utils\hub.py)

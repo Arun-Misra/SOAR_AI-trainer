@@ -1,0 +1,45 @@
+[34m[1mwandb[0m: Detected [huggingface_hub.inference, mcp] in use.
+[34m[1mwandb[0m: Use W&B Weave for improved LLM call tracing. Install Weave with `pip install weave` then add `import weave` to the top of your script.
+[34m[1mwandb[0m: For more information, check out the docs at: https://weave-docs.wandb.ai
+Traceback (most recent call last):
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 341, in <module>
+    main()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 305, in main
+    GRPOConfig, GRPOTrainer = import_trl_components()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 264, in import_trl_components
+    from trl import GRPOConfig, GRPOTrainer
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\wandb\sdk\lib\import_hooks.py", line 182, in _exec_module
+    self.loader.exec_module(module)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\__init__.py", line 20, in <module>
+    from .import_utils import _LazyModule
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 33, in <module>
+    _llm_blender_available = _is_package_available("llm_blender")
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\utils\import_utils.py", line 52, in _is_package_available
+    spec = importlib.util.find_spec(pkg_name)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\importlib\util.py", line 114, in find_spec
+    raise ValueError('{}.__spec__ is None'.format(name))
+ValueError: llm_blender.__spec__ is None
+Traceback (most recent call last):
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 341, in <module>
+    main()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 305, in main
+    GRPOConfig, GRPOTrainer = import_trl_components()
+  File "C:\Users\kanha\Downloads\MetaEnv\MetaEnv\vir_env\train.py", line 264, in import_trl_components
+    from trl import GRPOConfig, GRPOTrainer
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\wandb\sdk\lib\import_hooks.py", line 182, in _exec_module
+    self.loader.exec_module(module)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\__init__.py", line 20, in <module>
+    from .import_utils import _LazyModule
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\trl\import_utils.py", line 33, in <module>
+    _llm_blender_available = _is_package_available("llm_blender")
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\utils\import_utils.py", line 52, in _is_package_available
+    spec = importlib.util.find_spec(pkg_name)
+  File "C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\importlib\util.py", line 114, in find_spec
+    raise ValueError('{}.__spec__ is None'.format(name))
+ValueError: llm_blender.__spec__ is None

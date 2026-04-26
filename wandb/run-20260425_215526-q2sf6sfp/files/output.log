@@ -1,0 +1,38 @@
+[34m[1mwandb[0m: Detected [huggingface_hub.inference, mcp] in use.
+[34m[1mwandb[0m: Use W&B Weave for improved LLM call tracing. Weave is installed but not imported. Add `import weave` to the top of your script.
+[34m[1mwandb[0m: For more information, check out the docs at: https://weave-docs.wandb.ai
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+W0425 21:55:32.727397 912 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Unsloth: Your Flash Attention 2 installation seems to be broken. Using Xformers instead. No performance changes will be seen.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.4.8: Fast Qwen2 patching. Transformers: 5.5.0.
+   \\   /|    NVIDIA GeForce RTX 4070 Laptop GPU. Num GPUs = 1. Max memory: 7.996 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.8.0+cu126. CUDA: 8.9. CUDA Toolkit: 12.6. Triton: 3.6.0
+\        /    Bfloat16 = TRUE. FA [Xformers = None. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Loading weights: 100%|█████████████████████████████████████████| 338/338 [00:00<00:00, 690.63it/s]
+unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit does not have a padding token! Will use pad_token = <|PAD_TOKEN|>.
+Unsloth 2026.4.8 patched 28 layers with 28 QKV layers, 28 O layers and 28 MLP layers.
+[36m[1mweave[0m: Logged in as Weights & Biases user: arunm7648.
+[36m[1mweave[0m: View Weave data at https://wandb.ai/arunm7648-bi/ai-soar-rl-training/weave
+[weave.trace.init_message|INFO]Logged in as Weights & Biases user: arunm7648.
+View Weave data at https://wandb.ai/arunm7648-bi/ai-soar-rl-training/weave
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None}.
+==((====))==  Unsloth - 2x faster free finetuning | Num GPUs used = 1
+   \\   /|    Num examples = 2 | Num Epochs = 1 | Total steps = 1
+O^O/ \_/ \    Batch size per device = 1 | Gradient accumulation steps = 4
+\        /    Data Parallel GPUs = 1 | Total batch size (1 x 4 x 1) = 4
+ "-____-"     Trainable parameters = 18,464,768 of 1,562,179,072 (1.18% trained)
+  0%|                                                                       | 0/1 [00:00<?, ?it/s]Passing `generation_config` together with generation-related arguments=({'pad_token_id', 'cache_implementation', 'disable_compile'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+Both `max_new_tokens` (=128) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\modeling_attn_mask_utils.py:71: FutureWarning: The attention mask API under `transformers.modeling_attn_mask_utils` (`AttentionMaskConverter`) is deprecated and will be removed in Transformers v5.10. Please use the new API in `transformers.masking_utils`.
+  warnings.warn(DEPRECATION_MESSAGE, FutureWarning)
+C:\Users\kanha\AppData\Local\Programs\Python\Python310\lib\site-packages\transformers\modeling_attn_mask_utils.py:281: FutureWarning: The attention mask API under `transformers.modeling_attn_mask_utils` (`AttentionMaskConverter`) is deprecated and will be removed in Transformers v5.10. Please use the new API in `transformers.masking_utils`.
+  warnings.warn(DEPRECATION_MESSAGE, FutureWarning)
+`use_return_dict` is deprecated! Use `return_dict` instead!
+100%|███████████████████████████████████████████████████████████████| 1/1 [00:12<00:00, 12.49s/it]Unsloth: Restored added_tokens_decoder metadata in grpo_ai_soar_qwen\checkpoint-1\tokenizer_config.json.
+{'loss': '0', 'grad_norm': '0.7876', 'learning_rate': '5e-06', 'num_tokens': '1824', 'completions/mean_length': '128', 'completions/min_length': '128', 'completions/max_length': '128', 'completions/clipped_ratio': '1', 'completions/mean_terminated_length': '0', 'completions/min_terminated_length': '0', 'completions/max_terminated_length': '0', 'rewards/environment_reward_func/mean': '0.475', 'rewards/environment_reward_func/std': '1.126', 'reward': '0.475', 'reward_std': '1.126', 'frac_reward_zero_std': '0', 'entropy': '1.396', 'clip_ratio/low_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/high_max': '0', 'clip_ratio/region_mean': '0', 'epoch': '0.5'}
+100%|███████████████████████████████████████████████████████████████| 1/1 [00:14<00:00, 14.26s/it]
+{'train_runtime': '14.27', 'train_samples_per_second': '0.28', 'train_steps_per_second': '0.07', 'train_loss': '0', 'epoch': '0.5'}
+Unsloth: Restored added_tokens_decoder metadata in grpo_ai_soar_qwen\tokenizer_config.json.
