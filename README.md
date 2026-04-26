@@ -19,6 +19,13 @@ tags:
 
 AI-SOAR is a cybersecurity simulation where an RL agent acts as a SOC analyst defending a 20-node enterprise network against a spreading virus. The agent must decide each turn: scan, quarantine, or patch — while the adversary spreads and the step budget ticks down.
 
+
+BLOG POST URL- <https://huggingface.co/spaces/arun-misra/vir_env/blob/main/BLOG.md>
+---
+
+
+
+Training Script- <https://colab.research.google.com/drive/1X3V7jBT3fTvQFvrlzaH_spef4U-S78Tj#scrollTo=CsBfp3M7XTb8>
 ---
 
 ## Results
