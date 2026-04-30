@@ -28,6 +28,11 @@ BLOG POST URL- <https://huggingface.co/spaces/arun-misra/vir_env/blob/main/BLOG.
 Training Script- <https://colab.research.google.com/drive/1X3V7jBT3fTvQFvrlzaH_spef4U-S78Tj#scrollTo=CsBfp3M7XTb8>
 ---
 
+
+Project Link- <https://huggingface.co/spaces/arun-misra/vir_env>
+---
+
+
 ## Results
 
 50-episode benchmark comparing a **random (untrained) baseline** against a **greedy optimal policy** (target performance for RL training) across three difficulty levels:
